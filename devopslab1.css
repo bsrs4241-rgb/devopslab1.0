@@ -2,88 +2,90 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
-    background: linear-gradient(135deg, #e0e7ff 0%, #f3f4f6 100%);
+    background: linear-gradient(135deg, #ecfdf5 0%, #e2e8f0 100%);
     color: #1e293b;
     line-height: 1.6;
     padding: 30px 15px;
 }
 
 .resume-wrapper {
-    max-width: 900px;
+    max-width: 920px;
     margin: 0 auto;
     display: flex;
     background: #ffffff;
-    border-radius: 12px;
+    border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.15);
+    box-shadow: 0 20px 40px rgba(6, 78, 59, 0.12);
+    border: 1px solid #d1fae5;
 }
 
 /* Left Sidebar */
 .sidebar {
     width: 34%;
-    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    background: linear-gradient(180deg, #064e3b 0%, #022c22 100%);
     color: #f8fafc;
-    padding: 35px 25px;
-    border-right: 4px solid #800000; /* VIT Maroon Stripe */
+    padding: 38px 26px;
+    border-right: 4px solid #10b981;
 }
 
 .profile-badge {
     text-align: center;
-    padding-bottom: 22px;
+    padding-bottom: 24px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-    margin-bottom: 22px;
+    margin-bottom: 24px;
 }
 
 .initials {
-    width: 68px;
-    height: 68px;
-    margin: 0 auto 12px;
-    background: linear-gradient(135deg, #991b1b, #d97706);
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 14px;
+    background: linear-gradient(135deg, #10b981, #059669);
     color: #ffffff;
-    font-size: 1.5rem;
+    font-size: 1.55rem;
     font-weight: 700;
-    border-radius: 50%;
+    border-radius: 18px;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 6px 15px rgba(16, 185, 129, 0.35);
 }
 
 .profile-badge h1 {
-    font-size: 1.35rem;
+    font-size: 1.38rem;
     line-height: 1.3;
     color: #ffffff;
-    margin-bottom: 5px;
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
 }
 
 .profile-badge .role {
     font-size: 0.9rem;
     font-weight: 600;
-    color: #38bdf8; /* Bright Sky Blue Accent */
+    color: #6ee7b7;
 }
 
 .profile-badge .uni {
     font-size: 0.82rem;
-    color: #cbd5e1;
-    margin-top: 2px;
+    color: #a7f3d0;
+    margin-top: 3px;
 }
 
 .sidebar-section {
-    margin-bottom: 24px;
+    margin-bottom: 26px;
 }
 
 .sidebar-section h3 {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
-    color: #fbbf24; /* Gold Accent */
-    margin-bottom: 10px;
+    letter-spacing: 1.4px;
+    color: #34d399;
+    margin-bottom: 12px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    padding-bottom: 4px;
+    padding-bottom: 5px;
 }
 
 .contact-list {
@@ -92,25 +94,25 @@ body {
 }
 
 .contact-list li {
-    margin-bottom: 7px;
-    color: #e2e8f0;
+    margin-bottom: 8px;
+    color: #ecfdf5;
     word-break: break-word;
 }
 
 .contact-list span {
     font-weight: 600;
-    color: #94a3b8;
+    color: #6ee7b7;
 }
 
 /* Skill Tags */
 .skill-category {
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 .skill-label {
     font-size: 0.8rem;
-    color: #cbd5e1;
-    margin-bottom: 5px;
+    color: #d1fae5;
+    margin-bottom: 6px;
     font-weight: 600;
 }
 
@@ -121,11 +123,11 @@ body {
 }
 
 .skill-tags span {
-    background-color: rgba(56, 189, 248, 0.15);
-    color: #7dd3fc;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    padding: 3px 9px;
-    border-radius: 12px;
+    background-color: rgba(16, 185, 129, 0.18);
+    color: #a7f3d0;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    padding: 4px 10px;
+    border-radius: 6px;
     font-size: 0.78rem;
     font-weight: 500;
 }
@@ -133,43 +135,43 @@ body {
 .course-list {
     padding-left: 16px;
     font-size: 0.84rem;
-    color: #e2e8f0;
+    color: #ecfdf5;
 }
 
 .course-list li {
-    margin-bottom: 5px;
+    margin-bottom: 6px;
 }
 
 /* Right Main Content */
 .main-content {
     width: 66%;
-    padding: 35px 35px;
+    padding: 38px 36px;
     background-color: #ffffff;
 }
 
 .content-section {
-    margin-bottom: 24px;
+    margin-bottom: 26px;
 }
 
 .content-section h2 {
     font-size: 1.15rem;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #800000; /* VIT Maroon */
+    letter-spacing: 1.1px;
+    color: #065f46;
     display: flex;
     align-items: center;
-    margin-bottom: 12px;
-    border-bottom: 2px solid #f1f5f9;
-    padding-bottom: 5px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #d1fae5;
+    padding-bottom: 6px;
 }
 
 .objective-text {
     font-size: 0.92rem;
     color: #334155;
-    background: #f8fafc;
-    padding: 12px 15px;
-    border-left: 4px solid #0284c7;
-    border-radius: 0 6px 6px 0;
+    background: #f0fdf4;
+    padding: 14px 16px;
+    border-left: 4px solid #10b981;
+    border-radius: 0 8px 8px 0;
 }
 
 /* Cards */
@@ -177,14 +179,21 @@ body {
 .project-card {
     background: #f8fafc;
     border: 1px solid #e2e8f0;
-    border-left: 4px solid #800000;
-    border-radius: 6px;
-    padding: 12px 15px;
-    margin-bottom: 12px;
+    border-left: 4px solid #059669;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.timeline-card:hover,
+.project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
 }
 
 .project-card {
-    border-left-color: #0d9488; /* Teal Accent for Projects */
+    border-left-color: #0284c7;
 }
 
 .card-header {
@@ -193,26 +202,26 @@ body {
     align-items: center;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 .card-header h3 {
-    font-size: 1rem;
+    font-size: 1.02rem;
     color: #0f172a;
 }
 
 .badge-date {
-    background-color: #fee2e2;
-    color: #991b1b;
+    background-color: #d1fae5;
+    color: #065f46;
     font-size: 0.78rem;
     font-weight: 700;
-    padding: 2px 10px;
-    border-radius: 12px;
+    padding: 3px 10px;
+    border-radius: 6px;
 }
 
 .project-card .badge-date {
-    background-color: #ccfbf1;
-    color: #0f766e;
+    background-color: #e0f2fe;
+    color: #0369a1;
 }
 
 .institution {
@@ -224,13 +233,14 @@ body {
 .score {
     font-size: 0.88rem;
     color: #1e293b;
+    font-weight: 500;
     margin-top: 3px;
 }
 
 .tech-stack {
     font-size: 0.84rem;
     font-weight: 600;
-    color: #0d9488;
+    color: #0284c7;
     margin-bottom: 6px;
 }
 
@@ -241,7 +251,7 @@ body {
 }
 
 .bullet-list li {
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 /* Print-Friendly Rules */
@@ -252,6 +262,7 @@ body {
     }
     .resume-wrapper {
         box-shadow: none;
+        border: none;
         max-width: 100%;
     }
     * {
@@ -271,6 +282,6 @@ body {
     }
     .sidebar {
         border-right: none;
-        border-bottom: 4px solid #800000;
+        border-bottom: 4px solid #10b981;
     }
 }
